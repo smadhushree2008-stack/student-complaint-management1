@@ -1,0 +1,6 @@
+{
+  "name": "Student Complaint Management System",
+  "description": "Privacy-first Student Complaint Management System for colleges with separate Student, Faculty, and Administrator portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
